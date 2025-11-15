@@ -80,7 +80,7 @@ Este projeto será integrado a um backend com as seguintes tecnologias:
 1. Clone o repositório:
    ```bash
    git clone https://github.com/arthurjd03/call-to-action.git
-   cd seu-repositorio/docs
+   cd call-to-action/docs
    ```
 2. Abra o arquivo index.html com seu navegador.
    Você também pode usar uma extensão como "Live Server" no VS Code para visualização em tempo real.
